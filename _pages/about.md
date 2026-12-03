@@ -34,9 +34,9 @@ In my free time, I like to bike 🚴 and free-dive 🤿.
   <span class="pub-authors">**Tanise Ceron**, Joachim Baumann, Elisa Bassignana, Berat Cabuk, Dirk Hovy, Debora Nozza</span>
   <span class="pub-venue">_EMNLP_ (2026)</span>
 
-* [Structuring the Space of Perspectives](https://arxiv.org/pdf/2608.12113){: .pub-title}
+* [Structuring the Space of Perspectives](https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.827/140012/Structuring-the-Space-of-Perspectives){: .pub-title}
   <span class="pub-authors">Agnese Daffara, Sebastian Padó, **Tanise Ceron**</span>
-  <span class="pub-venue">_TACL_ (2026), to appear</span>
+  <span class="pub-venue">_TACL_ (2026)</span>
 
 * [Beyond prompt brittleness: Evaluating the reliability and consistency of political worldviews in LLMs](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00710/125176/Beyond-Prompt-Brittleness-Evaluating-the){: .pub-title}
   <span class="pub-authors">**Tanise Ceron**, Neele Falk, Ana Baric, Dmitry Nikolaev, Sebastian Padó</span>
